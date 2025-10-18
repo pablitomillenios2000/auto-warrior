@@ -1,4 +1,4 @@
-# Crypto Trader V 3.0
+# Crypto Automated Trader
 
 ![Crypto](./docs/img/crypto.png)
 
